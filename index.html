@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung Kopi 3D</title>
+</head>
+<body>
+    <aside id="panel">
+    <h1>Warung Kopi</h1>
+    <fieldset>
+        <legend>Kamera</legend>
+        <button id="viewFront">Tampak Depan</button>
+        <button id="viewTop">Tampak Atas</button>
+        <button id="viewFree">Bebas</button>
+    </fieldset>
+    <fieldset>
+        <legend>Benda (Atau klik di layar)</legend>
+        <select id="pick"></select>
+        <button data-mode="translate">Geser</button>
+        <button data-mode="rotate">Putar</button>
+        <button data-mode="scale">Skala</button>
+        <div class="grid">
+            <button data-move="x, -0.25">X-</button>
+            <button data-move="x, 0.25">X+</button>
+            <button data-move="z, -0.25">Z-</button>
+            <button data-move="z, 0.25">Z+</button>
+            <button data-rot="-15">Putar ⟲</button>
+            <button data-rot="15">Putar ⟳</button>
+            <button data-scale="0.9">Kecil</button>
+            <button data-scale="1.1">Besar</button>
+        </div>
+        <button id="reset">Reset Benda</button>
+    </fieldset>
+    <fieldset>
+        <legend>Cahaya</legend>
+        <label>Intensitas
+            <input type="range" id="intensity" min="0" max="3" step="0.1" value="1.5">
+        </label>
+        <label>Warna
+            <input type="color" id="color" value="#fff1d6">
+        </label>
+        <button id="dayNight">Mode Malam</button>
+    </fieldset>
+    <fieldset>
+        <legend>Tampilan</legend>
+        <button id="shading">Flat shading</button>
+        <button id="wire">Wireframe</button>
+    </fieldset>
+    </aside>
+    <main id="view"></main>
+</body>
+</html>
