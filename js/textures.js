@@ -6,7 +6,7 @@ function canvasTexture(draw) {
     const c = document.createElement('Canvas');
     c.width = c.height = 256;
     draw(c.getContext('2d'));
-    const t = new THREE.canvasTexture(c);
+    const t = new THREE.CanvasTexture(c);
     t.colorSpace = THREE.SRGBColorSpace;
     return t;
 }

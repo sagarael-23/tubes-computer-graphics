@@ -1,4 +1,4 @@
-// Moh Angga Rusmana, 5520125096
+// Mohamad Yusuf, 5520125048
 // Semua Benda
 
 import * as THREE from 'three';

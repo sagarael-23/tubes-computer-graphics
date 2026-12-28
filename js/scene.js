@@ -1,4 +1,4 @@
-// Moh Angga Rusmana, 5520125096
+// Mohamad Yusuf, 5520125048
 // Lantai, dinding, dan tiang
 import * as THREE from 'three';
 import {woodTexture} from './textures.js';
@@ -13,7 +13,7 @@ export function createRoom(scene) {
         return o;
     };
 
-    add(new THREE.BoxGeomtry(7, .1, 6), phong({
+    add(new THREE.BoxGeometry(7, .1, 6), phong({
         map: woodTexture('#9c7248', 3)
     }), 0, -.05, 0);
     const bambu = phong({ color: 0xc8a75c });
