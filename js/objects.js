@@ -35,6 +35,18 @@ function teko() {
   mesh(new THREE.TorusGeometry(.14, .03, 10, 24), m, -.22, .24, 0, g);
   return g;
 }
+function gelasKopi() {
+  const g = new THREE.Group();
+  const keramik = mat(0xf2eee6, { shininess: 80, side: THREE.DoubleSide });
+  const kopi = mat(0x3b1f0e, { shininess: 100 });
+
+  cyl(.17, .15, .02, keramik, 0, .01, 0, g);        // tatakan
+  cyl(.085, .085, .01, keramik, 0, .025, 0, g);     // dasar gelas
+  mesh(new THREE.CylinderGeometry(.11, .085, .2, 24, 1, true), keramik, 0, .12, 0, g); // badan
+  mesh(new THREE.CircleGeometry(.106, 24), kopi, 0, .19, 0, g).rotation.x = -Math.PI / 2; // kopi
+  mesh(new THREE.TorusGeometry(.05, .013, 10, 24), keramik, .14, .12, 0, g); // gagang
+  return g;
+}
 function pot() {
   const g = new THREE.Group(), daun = mat(0x3f8f45);
   cyl(.28, .2, .4, mat(0xa4522f), 0, .2, 0, g);
@@ -70,6 +82,8 @@ export function createObjects(scene) {
   const daftar = [
     ['Meja', meja(), [0, 0, 0]], ['Bangku depan', bangku(), [0, 0, 1.1]],
     ['Bangku belakang', bangku(), [0, 0, -1.1]], ['Teko', teko(), [.3, .86, 0]],
+    ['Gelas kopi 1', gelasKopi(), [-.5, .86, .25]],
+    ['Gelas kopi 2', gelasKopi(), [.7, .86, -.3]],
     ['Pot tanaman', pot(), [2.8, 0, 2]], ['Rak toples', rak(), [2.5, 0, -2.6]],
     ['Lampu gantung', lampu(), [0, 2.4, 0]], ['Foto kelompok', bingkai(), [-.8, 1.8, -2.88]],
   ];
